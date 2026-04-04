@@ -14,7 +14,7 @@ This project focuses on creating a modern, clean and mobile-friendly Spotify-lik
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stacks
 - **HTML5**
 - **CSS3**
 - **Font Awesome Icons**
